@@ -1,0 +1,38 @@
+# local copy of samplefile:
+/configuration/virtualhost-common.conf
+
+# I suspect these two should be part of freshsource-www-dependencies
+/include/common.php
+/www/robots.txt
+
+
+# Symlinks into FreshPorts, installed by freshsource-www-dependencies.
+# Directory symlinks have no trailing slash: git sees a symlink, not a
+# directory, so "classes/" would not match.
+/classes
+/configuration/database.php
+/configuration/freshports.conf.php
+/include/constants.local.php
+/include/constants.php
+/include/csrf.php
+/include/fontsize.php
+/include/htmlify.php
+/include/i18n.php
+/include/lib_autolink
+/include/new-user.php
+/include/password-reset-via-token.php
+/include/redirect-back.php
+/include/spam-filter-information.php
+/locale
+/vendor
+/www/css
+/www/fontsize.php
+/www/images/android-icon-*.png
+/www/images/captcha
+/www/images/favicon-*.png
+/www/images/ms-icon-*.png
+/www/javascript
+/www/language.php
+
+# Editor backup files.
+*~
